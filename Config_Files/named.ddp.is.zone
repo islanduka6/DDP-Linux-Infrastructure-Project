@@ -1,0 +1,25 @@
+; Forward Zone File for domain ddp.is
+$TTL    604800
+@       IN      SOA     server1.ddp.is. admin.ddp.is. (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+
+; Name Server record
+@       IN      NS      server1.ddp.is.
+
+; A records for infrastructure hosts
+server1 IN      A       192.168.100.10
+client1 IN      A       192.168.100.50
+client2 IN      A       192.168.100.51
+
+; CNAME aliases for upcoming project services (DNS, NTP, Syslog, Mail)
+ns1     IN      CNAME   server1.ddp.is.
+ntp     IN      CNAME   server1.ddp.is.
+syslog  IN      CNAME   server1.ddp.is.
+mail    IN      CNAME   server1.ddp.is.
+
+; MX record for Postfix mail server (Part 9)
+@       IN      MX 10   mail.ddp.is.

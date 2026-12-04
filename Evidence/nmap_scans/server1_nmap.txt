@@ -1,0 +1,15 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-04 14:11 +0000
+Nmap scan report for server1.local (192.168.100.10)
+Host is up (0.000089s latency).
+Not shown: 1016 closed tcp ports (conn-refused)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+25/tcp  open  smtp
+53/tcp  open  domain
+80/tcp  open  http
+143/tcp open  imap
+514/tcp open  shell
+631/tcp open  ipp
+993/tcp open  imaps
+
+Nmap done: 1 IP address (1 host up) scanned in 0.07 seconds

@@ -1,0 +1,8 @@
+PubkeyAuthentication yes
+PubkeyAcceptedAlgorithms +ssh-rsa
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+ChallengeResponseAuthentication no
+PermitRootLogin no
+MaxAuthTries 3
+X11Forwarding no

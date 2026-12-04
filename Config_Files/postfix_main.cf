@@ -1,0 +1,10 @@
+
+myhostname = server1.ddp.is
+mydomain = ddp.is
+myorigin = /etc/mailname
+mydestination = $myhostname, ddp.is, mail.ddp.is, localhost.ddp.is, localhost
+mynetworks = 127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128 192.168.100.0/24
+inet_interfaces = all
+inet_protocols = ipv4
+home_mailbox = Maildir/
+smtpd_tls_security_level = none
