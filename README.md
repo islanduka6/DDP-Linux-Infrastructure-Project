@@ -1,7 +1,7 @@
 # DDP ehf. Linux Enterprise Infrastructure Project (`ddp.is`)
 
 **Course:** Linux Level 7 — Final Group Assignment (20%)  
-**Group Members:** Laurynas Varskevicius, Khusrav Vokhidov  
+**Group Members:** Laurynas Varskevicius, Khusrav Vokhidov,Aleksei Jónsson  
 **Domain:** `ddp.is` (`192.168.100.0/24`)  
 
 ## Executive Summary
